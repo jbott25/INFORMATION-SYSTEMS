@@ -1,0 +1,94 @@
+body{
+    background-color:lightgoldenrodyellow
+
+}
+
+        .masthead {
+            background-color:lightyellow;
+            height: 300px;
+            text-align: center;
+            padding-top: 100px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+
+            text-align: center;
+
+}
+       h1 {
+        font-size: 100px; 
+        font-family: 'Dancing Script';
+        color: black; 
+}
+
+        .art-gallery {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 60px;
+            padding: 40px;
+        
+
+}
+        
+
+        .art-gallery img{
+            width: 200px;
+            max-width: 100%;
+            height: auto;
+            border-radius: 50px;
+        }
+
+        h2 {
+    margin-bottom: 5px;
+            text-align: center;
+}
+
+ul {
+    margin-top: 5px;
+}
+
+.center-list{
+    width:fit-content;
+    margin: 20px auto;
+    text-align: left;
+
+}
+
+.video{
+    display: block;
+    margin: 24px 0;
+    }
+
+.graph{
+    display: flex;
+    justify-content: center;
+}
+
+.button {
+  position: fixed;
+  display: inline-block;
+  padding: 10px 16px;
+  background-color: #333;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.button:hover {
+  background-color: #555;
+}
+
+.mood-button{
+   position: fixed;
+  top: 10px;
+  right: 20px;
+  z-index: 1000;
+  display: inline-block;
+  padding: 10px 16px;
+  background-color: #333;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
